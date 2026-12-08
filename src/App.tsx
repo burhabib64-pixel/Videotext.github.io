@@ -3,6 +3,7 @@ import { LogOut, UserCheck } from 'lucide-react';
 import { AppStoreView } from './components/AppStoreView';
 import { AuthModal } from './components/AuthModal';
 import { GitHubGuideModal } from './components/GitHubGuideModal';
+import { LegalModal } from './components/LegalModal';
 import { PublishVideoModal } from './components/PublishVideoModal';
 import { SavedView } from './components/SavedView';
 import { ShareAppModal } from './components/ShareAppModal';
@@ -40,6 +41,7 @@ export default function App() {
   const [shareAppModalOpen, setShareAppModalOpen] = useState(false);
   const [publishVideoModalOpen, setPublishVideoModalOpen] = useState(false);
   const [githubGuideOpen, setGithubGuideOpen] = useState(false);
+  const [legalOpen, setLegalOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const t = COPY[lang];
@@ -338,6 +340,13 @@ export default function App() {
             >
               {t.navGitHubGuide}
             </button>
+            <button
+              type="button"
+              onClick={() => setLegalOpen(true)}
+              className="hover:text-slate-300 transition-colors"
+            >
+              {lang === 'bn' ? 'প্রাইভেসি ও শর্তাবলী' : 'Privacy & Terms'}
+            </button>
           </div>
         </div>
       </footer>
@@ -407,6 +416,12 @@ export default function App() {
       <GitHubGuideModal
         open={githubGuideOpen}
         onClose={() => setGithubGuideOpen(false)}
+        lang={lang}
+      />
+
+      <LegalModal
+        open={legalOpen}
+        onClose={() => setLegalOpen(false)}
         lang={lang}
       />
     </div>

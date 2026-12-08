@@ -98,6 +98,19 @@ export function GitHubGuideModal({ open, onClose, lang }: GitHubGuideModalProps)
           ))}
         </div>
 
+        <div className="p-3.5 rounded-lg bg-[#0B0E14] border border-white/10 text-xs text-slate-300 space-y-2">
+          <p className="font-semibold text-white">
+            {lang === 'bn'
+              ? 'Google "Deceptive site / প্রতারক" সতর্কতা সরানোর উপায়:'
+              : 'How to clear a Google Safe Browsing "Deceptive site" warning:'}
+          </p>
+          <p className="text-slate-300 leading-relaxed">
+            {lang === 'bn'
+              ? '১) নতুন github.io ডোমেইনে লগইন ও ডাউনলোড বাটন থাকলে Google স্বয়ংক্রিয়ভাবে সতর্কতা দেখাতে পারে। ২) আপনার আপডেট করা কোড পুশ করার পর Google Search Console-এ সাইট verify করে Security Issues -> Request a review দিন অথবা safebrowsing.google.com/safebrowsing/report_error/ থেকে False Positive রিপোর্ট করুন।'
+              : '1) New github.io subdomains with sign-in and download buttons are sometimes auto-flagged by heuristic scanners. 2) After pushing this updated build (with Privacy Policy, verified HTTPS links, and zero 404 downloads), verify your URL in Google Search Console -> Security Issues -> Request a review, or submit a false-positive appeal at safebrowsing.google.com/safebrowsing/report_error/.'}
+          </p>
+        </div>
+
         <div className="p-3.5 rounded-lg bg-[#0B0E14] border border-white/10 text-xs text-slate-300 font-mono space-y-1">
           <p className="text-slate-400">Firebase Project ID: {FIREBASE_PROJECT_ID}</p>
           <p>git init && git add . && git commit -m &quot;Deploy StreamHarbor&quot;</p>

@@ -131,6 +131,12 @@ export function AuthModal({
           </div>
         )}
 
+        <div className="p-2.5 rounded-lg bg-[#0B0E14] border border-white/10 text-[11px] text-slate-300 leading-relaxed">
+          {lang === 'bn'
+            ? `নিরাপদ OAuth: এই সাইট কোনো পাসওয়ার্ড সংগ্রহ করে না। সাইন-ইন সরাসরি অফিসিয়াল Firebase (${FIREBASE_AUTH_DOMAIN}) ও Telegram-এর মাধ্যমে হয়।`
+            : `Official OAuth only: this site never collects passwords. Sign-in delegates directly to Firebase (${FIREBASE_AUTH_DOMAIN}) and Telegram.`}
+        </div>
+
         <div className="space-y-3">
           {/* Provider 1: Gmail / Google */}
           <button
