@@ -1,0 +1,6 @@
+{
+  "name": "StreamHarbor",
+  "description": "GitHub-safe creator video streaming, downloading, and App Store link sharing platform with Firebase integration and multi-provider authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
